@@ -23,7 +23,81 @@ body {
 img {
   max-width: 100%;
 }
+/* PROFESSIONAL FOOTER */
 
+.site-footer {
+  background: #0b1f3a;
+  color: #ffffff;
+  padding: 55px 8% 20px;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 50px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-logo {
+  display: inline-block;
+  color: #ffffff;
+  font-size: 25px;
+  font-weight: 800;
+  text-decoration: none;
+  margin-bottom: 15px;
+}
+
+.footer-brand p {
+  color: #c5d2e2;
+  max-width: 350px;
+  line-height: 1.8;
+}
+
+.footer-links h3 {
+  font-size: 17px;
+  margin-bottom: 18px;
+}
+
+.footer-links a {
+  display: block;
+  color: #c5d2e2;
+  text-decoration: none;
+  margin-bottom: 12px;
+  transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+  color: #55b7ff;
+}
+
+.footer-bottom {
+  max-width: 1200px;
+  margin: 40px auto 0;
+  padding-top: 20px;
+  border-top: 1px solid #34465e;
+  text-align: center;
+  color: #c5d2e2;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.footer-note {
+  margin-top: 7px;
+}
+
+/* MOBILE FOOTER */
+
+@media (max-width: 700px) {
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .site-footer {
+    padding: 40px 7% 20px;
+  }
+}
 a {
   transition: all 0.25s ease;
 }
