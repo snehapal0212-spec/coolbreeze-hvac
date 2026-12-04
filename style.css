@@ -23,6 +23,7 @@ body {
 img {
   max-width: 100%;
 }
+
 /* PROFESSIONAL FOOTER */
 
 .site-footer {
@@ -86,8 +87,6 @@ img {
   margin-top: 7px;
 }
 
-/* MOBILE FOOTER */
-
 @media (max-width: 700px) {
   .footer-content {
     grid-template-columns: 1fr;
@@ -98,6 +97,7 @@ img {
     padding: 40px 7% 20px;
   }
 }
+
 a {
   transition: all 0.25s ease;
 }
@@ -202,14 +202,11 @@ nav .nav-btn:hover {
   display: block;
   width: 100%;
   max-width: 500px;
-  height: 320px;
+  height: 300px;
   object-fit: cover;
   border-radius: 18px;
   box-shadow: 0 18px 45px rgba(16, 43, 80, 0.16);
   margin: 0 auto;
-}
-
-
 }
 
 /* ZIP FORM */
@@ -580,7 +577,7 @@ footer {
   }
 
   .hero-image img {
-    height: 350px;
+    height: 280px;
   }
 }
 
@@ -594,7 +591,7 @@ footer {
   }
 
   .hero-image img {
-    height: 320px;
+    height: 260px;
   }
 
   .about-box {
@@ -630,7 +627,8 @@ footer {
   }
 
   .hero-image img {
-    height: 245px;
+    height: 220px;
+    max-width: 100%;
   }
 
   .trust-strip {
