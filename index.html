@@ -9,195 +9,287 @@
 
   <meta name="description" content="Explore HVAC guides for Dallas, Texas homeowners, including AC repair, installation, heating systems and routine maintenance.">
 
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
   <header class="header">
     <a href="index.html" class="logo">CoolBreeze<span> HVAC</span></a>
+
     <nav>
       <a href="index.html">Home</a>
       <a href="#services">Services</a>
       <a href="#about">About</a>
-     <a href="#services" class="nav-btn">Explore Guides</a>
+      <a href="#services" class="nav-btn">Explore Guides</a>
     </nav>
   </header>
 
   <main>
-    
-<section class="hero">
-  <div class="hero-content">
-    <p class="tagline">YOUR HOME COMFORT GUIDE</p>
 
-    <h1>Reliable HVAC Guidance for a More Comfortable Home</h1>
+    <!-- HERO SECTION -->
+    <section class="hero">
 
-    <p class="hero-description">
-      Discover helpful information about air conditioning,
-      heating systems, HVAC maintenance and home comfort
-      for homeowners in Dallas, Texas.
-    </p>
+      <div class="hero-content">
+        <p class="tagline">YOUR HOME COMFORT GUIDE</p>
 
-    <form class="zip-form" id="zip-form">
-      <input
-        type="text"
-        id="zip-code"
-        placeholder="Enter your 5-digit ZIP code"
-        maxlength="5"
-        inputmode="numeric"
-        required
-      >
-      <button type="submit">Explore</button>
-    </form>
+        <h1>Reliable HVAC Guidance for a More Comfortable Home</h1>
 
-    <a href="#services"
-       style="display:inline-block; margin-top:14px; color:#1689e8; font-weight:700; text-decoration:none;">
-       Explore HVAC Guides →
-    </a>
+        <p class="hero-description">
+          Discover helpful information about air conditioning,
+          heating systems, HVAC maintenance and home comfort
+          for homeowners in Dallas, Texas.
+        </p>
 
-    <small>Helpful HVAC information for Dallas homeowners.</small>
-  </div>
+        <form class="zip-form" id="zip-form">
+          <input
+            type="text"
+            id="zip-code"
+            placeholder="Enter your 5-digit ZIP code"
+            maxlength="5"
+            inputmode="numeric"
+            required
+          >
+          <button type="submit">Explore</button>
+        </form>
 
-  <div class="hero-image">
-    <img
-      src="hero-hvac.jpg"
-      alt="HVAC technician inspecting an outdoor air conditioning unit"
-    >
-  </div>
-</section>
+        <a href="#services"
+           style="display:inline-block; margin-top:14px; color:#1689e8; font-weight:700; text-decoration:none;">
+          Explore HVAC Guides →
+        </a>
 
+        <small>Helpful HVAC information for Dallas homeowners.</small>
+      </div>
 
-    <section class="trust-strip" aria-label="Website information">
-      <div><strong>4</strong><span>HVAC topic guides</span></div>
-      <div><strong>Dallas</strong><span>Texas area focus</span></div>
-      <div><strong>Helpful</strong><span>Home comfort information</span></div>
+      <div class="hero-image">
+        <img
+          src="hero-hvac.jpg"
+          alt="HVAC technician inspecting an outdoor air conditioning unit"
+        >
+      </div>
+
     </section>
 
+    <!-- TRUST STRIP -->
+    <section class="trust-strip" aria-label="Website information">
+      <div>
+        <strong>4</strong>
+        <span>HVAC topic guides</span>
+      </div>
+
+      <div>
+        <strong>Dallas</strong>
+        <span>Texas area focus</span>
+      </div>
+
+      <div>
+        <strong>Helpful</strong>
+        <span>Home comfort information</span>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
     <section class="services section-pad" id="services">
+
       <p class="tagline">WHAT YOU CAN EXPLORE</p>
       <h2>Explore Our HVAC Guides</h2>
-      <p class="section-intro">Learn the basics of common heating and cooling services before deciding what your home may need.</p>
 
-    
-<div class="service-grid">
+      <p class="section-intro">
+        Learn the basics of common heating and cooling services
+        before deciding what your home may need.
+      </p>
 
-  <article class="service-card">
-    <div class="service-icon">❄️</div>
-    <h3>AC Repair Guide</h3>
-    <p>Understand common air conditioning problems, possible causes and when to contact a qualified HVAC professional.</p>
-    <a href="ac-repair.html">Explore Guide <span aria-hidden="true">→</span></a>
-  </article>
+      <div class="service-grid">
 
-  <article class="service-card">
-    <div class="service-icon">🏡</div>
-    <h3>AC Installation Guide</h3>
-    <p>Explore AC system types, installation planning, energy efficiency and important considerations for your home.</p>
-    <a href="ac-installation.html">Explore Guide <span aria-hidden="true">→</span></a>
-  </article>
+        <article class="service-card">
+          <div class="service-icon">❄️</div>
+          <h3>AC Repair Guide</h3>
+          <p>
+            Understand common air conditioning problems, possible
+            causes and when to contact a qualified HVAC professional.
+          </p>
+          <a href="ac-repair.html">Explore Guide →</a>
+        </article>
 
-  <article class="service-card">
-    <div class="service-icon">🔥</div>
-    <h3>Heating Repair Guide</h3>
-    <p>Learn about common heating system issues, warning signs and questions to ask a qualified professional.</p>
-    <a href="heating-repair.html">Explore Guide <span aria-hidden="true">→</span></a>
-  </article>
+        <article class="service-card">
+          <div class="service-icon">🏡</div>
+          <h3>AC Installation Guide</h3>
+          <p>
+            Explore AC system types, installation planning, energy
+            efficiency and important considerations for your home.
+          </p>
+          <a href="ac-installation.html">Explore Guide →</a>
+        </article>
 
-  <article class="service-card">
-    <div class="service-icon">⚙️</div>
-    <h3>HVAC Maintenance Guide</h3>
-    <p>Discover routine maintenance basics, filter care and ways to understand your home's heating and cooling system.</p>
-    <a href="hvac-maintenance.html">Explore Guide <span aria-hidden="true">→</span></a>
-  </article>
+        <article class="service-card">
+          <div class="service-icon">🔥</div>
+          <h3>Heating Repair Guide</h3>
+          <p>
+            Learn about common heating system issues, warning signs
+            and questions to ask a qualified professional.
+          </p>
+          <a href="heating-repair.html">Explore Guide →</a>
+        </article>
 
-</div>
+        <article class="service-card">
+          <div class="service-icon">⚙️</div>
+          <h3>HVAC Maintenance Guide</h3>
+          <p>
+            Discover routine maintenance basics, filter care and ways
+            to understand your home's heating and cooling system.
+          </p>
+          <a href="hvac-maintenance.html">Explore Guide →</a>
+        </article>
 
+      </div>
     </section>
-    
-<section class="why-section section-pad">
-  <div class="why-copy">
-    <p class="tagline">WHY COOLBREEZE HVAC</p>
-    <h2>Everything You Need to Understand Home Comfort</h2>
-    <p>
-      Explore easy-to-understand information about heating,
-      cooling and home maintenance. Our guides help you learn
-      the basics and make more informed decisions.
-    </p>
-  </div>
 
-  <div class="why-grid">
-    <article class="why-card">
-      <span>01</span>
-      <h3>Easy to Understand</h3>
-      <p>Simple explanations of common HVAC topics for homeowners.</p>
-    </article>
+    <!-- WHY SECTION -->
+    <section class="why-section section-pad">
 
-    <article class="why-card">
-      <span>02</span>
-      <h3>Helpful Guides</h3>
-      <p>Dedicated guides for AC repair, installation and heating.</p>
-    </article>
+      <div class="why-copy">
+        <p class="tagline">WHY COOLBREEZE HVAC</p>
 
-    <article class="why-card">
-      <span>03</span>
-      <h3>Home Comfort</h3>
-      <p>Learn about indoor comfort and HVAC system maintenance.</p>
-    </article>
+        <h2>Everything You Need to Understand Home Comfort</h2>
 
-    <article class="why-card">
-      <span>04</span>
-      <h3>Simple Navigation</h3>
-      <p>Find the information you need through organized topic pages.</p>
-    </article>
-  </div>
-</section>
+        <p>
+          Explore easy-to-understand information about heating,
+          cooling and home maintenance. Our guides help you learn
+          the basics and make more informed decisions.
+        </p>
+      </div>
 
+      <div class="why-grid">
 
+        <article class="why-card">
+          <span>01</span>
+          <h3>Easy to Understand</h3>
+          <p>Simple explanations of common HVAC topics for homeowners.</p>
+        </article>
+
+        <article class="why-card">
+          <span>02</span>
+          <h3>Helpful Guides</h3>
+          <p>Dedicated guides for AC repair, installation and heating.</p>
+        </article>
+
+        <article class="why-card">
+          <span>03</span>
+          <h3>Home Comfort</h3>
+          <p>Learn about indoor comfort and HVAC system maintenance.</p>
+        </article>
+
+        <article class="why-card">
+          <span>04</span>
+          <h3>Simple Navigation</h3>
+          <p>Find information through organized topic pages.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ABOUT -->
     <section class="about section-pad" id="about">
+
       <div class="about-copy">
         <p class="tagline">ABOUT THIS WEBSITE</p>
+
         <h2>Comfort Information Made Simple</h2>
-        <p>CoolBreeze HVAC is a demonstration website designed to help homeowners explore heating and cooling topics. It is an informational project, not a currently operating HVAC contractor.</p>
+
+        <p>
+          CoolBreeze HVAC is a demonstration website designed to
+          help homeowners explore heating and cooling topics.
+          It is an informational project, not a currently operating
+          HVAC contractor.
+        </p>
       </div>
+
       <div class="about-box">
         <h3>Looking for HVAC information?</h3>
-        <p>Choose one of the topic guides to learn more about common home heating and cooling systems.</p>
+
+        <p>
+          Choose one of the topic guides to learn more about common
+          home heating and cooling systems.
+        </p>
+
         <a href="#services">Explore the Guides →</a>
       </div>
+
     </section>
 
+    <!-- FAQ -->
     <section class="faq-section section-pad" id="faq">
+
       <p class="tagline">COMMON QUESTIONS</p>
       <h2>HVAC FAQs</h2>
-      <p class="section-intro">A few general answers to common home heating and cooling questions.</p>
+
+      <p class="section-intro">
+        A few general answers to common home heating and cooling questions.
+      </p>
 
       <div class="faq-list">
+
         <details class="faq-item">
           <summary>What does HVAC mean?</summary>
-          <p>HVAC stands for heating, ventilation and air conditioning. It refers to systems that help manage indoor temperature and air circulation.</p>
+          <p>
+            HVAC stands for heating, ventilation and air conditioning.
+            It refers to systems that help manage indoor temperature
+            and air circulation.
+          </p>
         </details>
+
         <details class="faq-item">
           <summary>How often should an HVAC system be checked?</summary>
-          <p>Maintenance timing depends on the equipment and manufacturer guidance. Check your system manual and consult a qualified local professional for advice.</p>
+          <p>
+            Maintenance timing depends on the equipment and manufacturer
+            guidance. Check your system manual and consult a qualified
+            local professional for advice.
+          </p>
         </details>
+
         <details class="faq-item">
           <summary>Why is my air conditioner not cooling properly?</summary>
-          <p>There can be several causes, such as an incorrect thermostat setting, a clogged filter or an equipment issue. For electrical, refrigerant or mechanical problems, contact a qualified HVAC professional.</p>
+          <p>
+            There can be several causes, such as an incorrect thermostat
+            setting, a clogged filter or an equipment issue. For electrical,
+            refrigerant or mechanical problems, contact a qualified
+            HVAC professional.
+          </p>
         </details>
+
         <details class="faq-item">
           <summary>Does this website provide HVAC service appointments?</summary>
-          <p>No. This is currently a demonstration website. The inquiry form below does not send or store personal information and no service appointment can be booked here.</p>
+          <p>
+            No. This is currently a demonstration website. The inquiry
+            form below does not send or store personal information and
+            no service appointment can be booked here.
+          </p>
         </details>
+
       </div>
     </section>
 
+    <!-- DEMO CONTACT FORM -->
     <section class="contact section-pad" id="contact">
+
       <p class="tagline">DEMO INQUIRY FORM</p>
       <h2>Explore a Sample Service Inquiry</h2>
-      <p class="section-intro">This form is for demonstrating the website layout only. Do not enter real personal information.</p>
+
+      <p class="section-intro">
+        This form is for demonstrating the website layout only.
+        Do not enter real personal information.
+      </p>
 
       <form id="lead-form">
+
         <input type="text" placeholder="Sample Name" aria-label="Sample name" required>
+
         <input type="email" placeholder="Sample Email Address" aria-label="Sample email address" required>
+
         <input type="tel" placeholder="Sample Phone Number" aria-label="Sample phone number" required>
+
         <input type="text" placeholder="ZIP Code" aria-label="ZIP code" required>
+
         <select aria-label="Select a service" required>
           <option value="">Select a Topic</option>
           <option>AC Repair</option>
@@ -205,56 +297,68 @@
           <option>Heating Repair</option>
           <option>HVAC Maintenance</option>
         </select>
+
         <label class="consent">
           <input type="checkbox" required>
           I understand this is a demo form and will not send my information.
         </label>
+
         <button type="submit">Test Demo Form</button>
+
       </form>
-      <p class="demo-note">Demo only: This form does not send or store personal information.</p>
+
+      <p class="demo-note">
+        Demo only: This form does not send or store personal information.
+      </p>
+
     </section>
+
   </main>
 
+  <!-- FOOTER -->
+  <footer class="site-footer">
 
-<footer class="site-footer">
-  <div class="footer-content">
+    <div class="footer-content">
 
-    <div class="footer-brand">
-      <a href="index.html" class="footer-logo">CoolBreeze HVAC</a>
-      <p>
-        Your home comfort guide. Explore helpful information
-        about heating, cooling and HVAC maintenance.
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo">CoolBreeze HVAC</a>
+
+        <p>
+          Your home comfort guide. Explore helpful information
+          about heating, cooling and HVAC maintenance.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <a href="index.html">Home</a>
+        <a href="#services">HVAC Guides</a>
+        <a href="#about">About Us</a>
+        <a href="#faq">FAQs</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>Explore Guides</h3>
+        <a href="ac-repair.html">AC Repair</a>
+        <a href="ac-installation.html">AC Installation</a>
+        <a href="heating-repair.html">Heating Repair</a>
+        <a href="hvac-maintenance.html">HVAC Maintenance</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 CoolBreeze HVAC. All rights reserved.</p>
+
+      <p class="footer-note">
+        Demonstration website for informational purposes only.
+        Not an HVAC contractor or service provider.
       </p>
     </div>
 
-    <div class="footer-links">
-      <h3>Quick Links</h3>
-      <a href="index.html">Home</a>
-      <a href="#services">HVAC Guides</a>
-      <a href="#about">About Us</a>
-      <a href="#faq">FAQs</a>
-    </div>
-
-    <div class="footer-links">
-      <h3>Explore Guides</h3>
-      <a href="ac-repair.html">AC Repair</a>
-      <a href="ac-installation.html">AC Installation</a>
-      <a href="heating-repair.html">Heating Repair</a>
-      <a href="hvac-maintenance.html">HVAC Maintenance</a>
-    </div>
-
-  </div>
-
-  <div class="footer-bottom">
-    <p>© 2026 CoolBreeze HVAC. All rights reserved.</p>
-    <p class="footer-note">
-      Demonstration website for informational purposes only.
-      Not an HVAC contractor or service provider.
-    </p>
-  </div>
-</footer>
-
+  </footer>
 
   <script src="script.js"></script>
+
 </body>
 </html>
